@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="calculator" role="application" aria-label="Калькулятор">
+        <div class="screen" id="screen" aria-live="polite"></div>
+
+        <div class="keys" role="group" aria-label="Кнопки калькулятора">
+          <!-- row 1 -->
+          <button class="btn btn-ac" id="btn-acaunt" data-action="all-clear">AC</button>
+          <button class="btn btn-del" id="btn-delish" data-action="delete">DEL</button>
+          <button class="btn btn-op" id="btn-lolikot" data-value="%">%</button>
+          <button class="btn btn-op" id="btn-open" data-value="/">÷</button>
+
+          <!-- row 2 --> 
+          <button class="btn" id="baton" data-value="7">7</button>
+          <button class="btn" id="burger" data-value="8">8</button>
+          <button class="btn" id="popklir" data-value="9">9</button>
+          <button class="btn btn-op" id="miniven" data-value="*">×</button>
+
+          <!-- row 3 -->
+          <button class="btn" id="shora" data-value="4">4</button>
+          <button class="btn" id="bosin" data-value="5">5</button>
+          <button class="btn" id="dolda" data-value="6">6</button>
+          <button class="btn btn-op" id="korking" data-value="-">−</button>
+
+          <!-- row 4 -->
+          <button class="btn" id="shiva" data-value="1">1</button>
+          <button class="btn" id="stali" data-value="2">2</button>
+          <button class="btn" id="dota" data-value="3">3</button>
+          <button class="btn btn-op" id="uspex" data-value="+">+</button>
+
+          <!-- row 5 -->
+          <button class="btn btn-plusminus" id="udacha" data-action="negate">±</button>
+          <button class="btn" id="mnenia" data-value="0">0</button>
+          <button class="btn" id="bigsmok" data-value=".">.</button>
+          <button class="btn btn-eq" id="ronaldostoaki" data-action="equals">=</button>
+        </div>
+      </section>
+
+
+
+
+
+    <script src="main.js"></script>
+</body>
+</html>
